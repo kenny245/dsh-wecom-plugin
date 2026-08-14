@@ -1,0 +1,24 @@
+{
+  "name": "dsh-wecom-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted compliant WeCom archive search and todo drafting for DeepSeek Harness.",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@11.19.0",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false",
+    "test": "node --test --experimental-strip-types packages/domain/test/*.test.ts packages/service/test/*.test.ts packages/plugin/test/*.test.ts",
+    "check": "pnpm run typecheck && pnpm run test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/pg": "^8.15.6",
+    "cordis": "^3.18.1",
+    "typescript": "^5.9.3"
+  }
+}

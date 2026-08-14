@@ -1,0 +1,28 @@
+{
+  "name": "@omdsh/dsh-wecom-plugin",
+  "version": "0.1.0",
+  "description": "Native DeepSeek Harness Cordis plugin for compliant WeCom archive search.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "keywords": ["dsh-plugin", "cordis", "wecom", "compliance"],
+  "peerDependencies": {
+    "cordis": "^3.18.1"
+  },
+  "dependencies": {
+    "@omdsh/wecom-domain": "workspace:*"
+  },
+  "scripts": {
+    "build": "tsc -b",
+    "typecheck": "tsc -b --pretty false",
+    "test": "node --test --experimental-strip-types test/*.test.ts"
+  }
+}
