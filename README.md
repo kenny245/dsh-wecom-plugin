@@ -47,6 +47,8 @@ deployment environment. It requires Node 22.19+, Corepack/pnpm, PostgreSQL,
 and a customer-local WeCom SDK sidecar.
 
 ```sh
+git clone https://github.com/kenny245/dsh-wecom-plugin.git
+cd dsh-wecom-plugin
 corepack enable
 pnpm install --frozen-lockfile
 psql "$DATABASE_URL" -f infra/postgres/migrations/001_initial.sql

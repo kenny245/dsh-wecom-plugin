@@ -18,6 +18,8 @@ It is a community integration project for DeepSeek Harness. It must not be repre
 This is currently a source-install, self-hosted MVP. In a customer-controlled environment:
 
 ```sh
+git clone https://github.com/kenny245/dsh-wecom-plugin.git
+cd dsh-wecom-plugin
 corepack enable
 pnpm install --frozen-lockfile
 psql "$DATABASE_URL" -f infra/postgres/migrations/001_initial.sql
