@@ -38,3 +38,15 @@
   were absent, then passed after AES-256-GCM envelope implementation.
 - Next: add audit-chain and consent/todo contracts, then move to service
   ingestion and search orchestration.
+- Implemented the service composition: local SDK adapter contract, RSA key
+  resolver, PostgreSQL encrypted repository and consent lookup, HMAC audit sink,
+  authenticated HTTP API, scheduled/admin incremental sync, and Cordis plugin.
+- Added migration, container/deployment assets, CI, license, contributor and
+  security documentation.
+- Final validation passed: frozen install, typecheck, 20 tests, build, staged
+  whitespace check, and credential-pattern scan. Committed the local result as
+  `2fb0276` on `codex/dsh-wecom-plugin-mvp`; no remote exists.
+- GitHub CLI is authenticated as `kenny245` with `repo`/`workflow` scopes, but
+  `omdsh-dev` membership verification requires unavailable `admin:org` scope.
+  Publication awaits an organization owner confirming or granting repository-
+  creation permission.

@@ -39,7 +39,7 @@ Status: complete
    do not publish or configure a GitHub remote.
 
 ### Phase 2 — Workspace and executable contract tests
-Status: pending
+Status: complete
 
 1. Create `pnpm-workspace.yaml`, TypeScript composite configuration, package
    manifests, formatting/linting configuration, and no-secret `.gitignore`.
@@ -49,7 +49,7 @@ Status: pending
 3. Run each new test suite and record its expected initial failure (red phase).
 
 ### Phase 3 — Shared domain and compliance core
-Status: pending
+Status: complete
 
 1. Implement typed identities, conversation membership, archival-consent state,
    normalized messages, citations, and RFC 7807-like error codes.
@@ -63,7 +63,7 @@ Status: pending
    source message IDs; prohibit task creation and send operations in types.
 
 ### Phase 4 — Service persistence, ingestion, and HTTP API
-Status: pending
+Status: complete
 
 1. Add PostgreSQL migrations for users, memberships, conversations,
    participants, encrypted archive messages, sync cursors, grants, and audit
@@ -82,7 +82,7 @@ Status: pending
    real WeCom data or credentials.
 
 ### Phase 5 — Native DSH/Cordis plugin
-Status: pending
+Status: complete
 
 1. Export `name` and `apply` from the package entry point, with a typed Cordis
    config schema for service URL, audience, request timeout, and client token.
@@ -94,7 +94,7 @@ Status: pending
 4. Document the Cordis config wiring and permission model.
 
 ### Phase 6 — Operational documentation and publication readiness
-Status: pending
+Status: complete (local repository)
 
 1. Write README, architecture/security/deployment docs, environment template,
    Docker Compose for PostgreSQL and the service, licensing, contribution,
@@ -137,3 +137,16 @@ fully self-hosted deployment.
 | `git switch -c` could not create `HEAD.lock` | 1 | Repository initialized successfully; branch switch deferred while work proceeds, then will be retried after the initial commit. |
 | PowerShell blocks `npm.ps1` | 1 | Use `npm.cmd`, `pnpm.cmd`, and `corepack.cmd` for workspace commands. |
 | GitHub tree API URL rejected by browser safety checks | 1 | The upstream README/development guide already established the required Cordis/plugin convention; use the approved public API surface from the brief and verify against the installed package typecheck. |
+| Sandboxed Git could not write `HEAD.lock` | 2 | Used an elevated, one-command `safe.directory` override to create the requested local `codex/` branch. |
+| GitHub org membership check returned 404 | 1 | The active token lacks `admin:org`; local validation is complete, but an `omdsh-dev` owner must confirm/create-repository permission before publication. |
+
+## Final local validation
+
+- `pnpm install --frozen-lockfile` passed.
+- `pnpm run check` passed: TypeScript typecheck plus 20 Node tests.
+- `pnpm run build` passed.
+- Staged whitespace check passed after excluding generated `*.tsbuildinfo` files.
+- Credential-pattern scan found no private-key, GitHub token, or AWS access-key
+  patterns outside the intentionally non-secret placeholders.
+- Local root commit: `2fb0276 feat: add compliant WeCom archive search MVP` on
+  `codex/dsh-wecom-plugin-mvp`; no Git remote was created.
