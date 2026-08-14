@@ -64,5 +64,6 @@
   passed.
 - Created and published the public personal repository
   `kenny245/dsh-wecom-plugin`; `codex/dsh-wecom-plugin-mvp` is the default
-  branch. The repository URL placeholder will be replaced in the community
-  submission draft before the final documentation-only push.
+  branch. The repository URL is now recorded in the community submission draft
+  and README. Remote branch head, public visibility, origin URL, and local
+  worktree were verified after the documentation push.
