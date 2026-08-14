@@ -15,9 +15,9 @@ drafts; it never sends messages or creates tasks.
   domain package. Node 22+ is the baseline.
 - The backend is the only component that sees archive plaintext, private keys,
   or WeCom credentials. The DSH plugin only sends authenticated requests to it.
-- PostgreSQL is the durable self-hosted store. Full-text search is implemented
-  with PostgreSQL TSVECTOR; a provider interface keeps hosted search possible
-  later without changing authorization semantics.
+- PostgreSQL is the durable self-hosted store. The MVP uses a bounded encrypted
+  candidate scan after authorization; a provider interface keeps later indexing
+  and hosted search possible without changing authorization semantics.
 - The WeCom official C SDK is isolated behind a local sidecar adapter contract.
   The service provides polling, per-message RSA unwrap + SDK decrypt orchestration,
   encrypted persistence, cursor advancement, and explicit failures. It will not
@@ -106,6 +106,16 @@ Status: complete (local repository)
 3. Run clean install, typecheck, tests, build, and static checks. Inspect the
    git diff and scan tracked files for credential-like values.
 4. Commit only after validation succeeds, on `codex/dsh-wecom-plugin-mvp`.
+
+### Phase 7 — Community submission package
+Status: complete
+
+1. [x] Record the required submission metadata in the README without inventing a
+   repository URL or maintainer identity.
+2. [x] Add a ready-to-post GitHub Discussion draft titled `[Plugin] DSH WeCom
+   Archive Search`.
+3. [x] Validate documentation references and the completed local build, then commit
+   documentation only.
 
 ## Verification matrix
 

@@ -50,3 +50,15 @@
   `omdsh-dev` membership verification requires unavailable `admin:org` scope.
   Publication awaits an organization owner confirming or granting repository-
   creation permission.
+
+## 2026-08-14 — Community submission package (complete)
+
+- Applying the required omdsh-dev/community submission fields to the README and
+  a GitHub Discussion draft.
+- Repository URL and maintainer identity are intentionally represented by
+  explicit replacement placeholders until the organization confirms them.
+- Added `docs/community-submission-draft.md` with the post title `[Plugin] DSH
+  WeCom Archive Search`, source-install/usage guidance, license/copyright,
+  maintenance, risk, and compatibility sections.
+- Re-ran `pnpm run check` (typecheck plus 20 tests) and `pnpm run build`; both
+  passed.

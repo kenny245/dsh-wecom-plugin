@@ -3,6 +3,20 @@
 Self-hosted TypeScript service plus native Cordis plugin for compliant WeCom
 Conversation Content Archive search and cited todo drafts.
 
+## Community submission metadata
+
+| Field | Current value |
+| --- | --- |
+| Plugin name | `dsh-wecom-archive` |
+| Repository URL | `REPOSITORY_URL_TO_BE_REPLACED_BEFORE_POSTING` |
+| Relationship to DeepSeek | A native Cordis plugin for DeepSeek Harness. This is an integration project; do not present it as an official DeepSeek AI product without explicit approval. |
+| Open-source license | [MIT](LICENSE) |
+| Copyright ownership | The current LICENSE names `omdsh-dev`; confirm the legal copyright holder before public release. |
+| Maintenance status | MVP foundation; pre-publication. No primary maintainer has been confirmed yet. |
+| Primary maintainer | `PRIMARY_MAINTAINER_NAME_TO_BE_CONFIRMED` |
+
+The ready-to-post Discussion text is in [the community submission draft](docs/community-submission-draft.md). Replace every all-caps placeholder before posting it.
+
 ## Scope
 
 - Authorized search and todo drafts only; no messages, task creation, media
@@ -25,14 +39,16 @@ Conversation Content Archive search and cited todo drafts.
 Read [architecture](docs/architecture.md), [threat model](docs/threat-model.md),
 and [deployment](docs/deployment.md) before deploying.
 
-## Development
+## Installation and usage
 
-Requires Node 22.19+, Corepack/pnpm, PostgreSQL, and a customer-local WeCom SDK
-sidecar.
+This repository is not yet published. Until a package or repository URL is
+confirmed, install it from a source checkout in the customer-controlled
+deployment environment. It requires Node 22.19+, Corepack/pnpm, PostgreSQL,
+and a customer-local WeCom SDK sidecar.
 
 ```sh
 corepack enable
-pnpm install
+pnpm install --frozen-lockfile
 psql "$DATABASE_URL" -f infra/postgres/migrations/001_initial.sql
 cp .env.example .env
 pnpm run check
@@ -57,6 +73,29 @@ ctx.plugin(wecomArchive, {
 
 The backend resolves the actor identity from the token; request payloads cannot
 select a role.
+
+After starting the archive service, use the configured plugin command or its
+exposed search/todo-draft operation. A todo draft is only a review artifact:
+the MVP never sends a message, creates a task, or changes WeCom.
+
+## Risks, limitations, and compatibility
+
+- This is a pre-publication MVP for compliant WeCom Conversation Content Archive
+  deployments, not unrestricted employee visibility. Customers remain
+  responsible for their archive entitlement, consent, retention, and access
+  policy.
+- External conversations are searchable only when the configured consent
+  resolver reports effective archive consent. Missing or incorrect consent data
+  fails explicitly; it does not expand access.
+- The service performs a bounded PostgreSQL candidate scan after authorization.
+  It is intentionally conservative but needs additional indexing before use
+  with unbounded archive volumes.
+- Attachments/media, automatic task creation, automatic message sending,
+  managed hosting, and MCP are outside the MVP. Todo drafts require human
+  verification.
+- Compatibility target: Node.js `>=22.19.0`, pnpm `>=11.19.0`, PostgreSQL, a
+  compatible DeepSeek Harness/Cordis host, and a customer-supplied compatible
+  WeCom archive SDK sidecar. DSH/Cordis and SDK API changes may require updates.
 
 ## Checks
 
