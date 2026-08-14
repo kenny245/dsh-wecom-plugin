@@ -127,6 +127,15 @@ Status: complete
 3. [x] Replace the community-draft repository URL placeholder, commit/push it,
    and verify remote visibility, branch head, and clean worktree.
 
+### Phase 9 — Copy-ready community submission artifact
+Status: complete
+
+1. [x] Add a clean, title-and-body-only Markdown artifact with public repository
+   and LICENSE URLs.
+2. [x] Link the copy-ready artifact from the README and correct stale publication
+   wording.
+3. [x] Validate, commit, push, and report the public file URL.
+
 ## Verification matrix
 
 | Area | Required evidence |

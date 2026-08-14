@@ -67,3 +67,14 @@
   branch. The repository URL is now recorded in the community submission draft
   and README. Remote branch head, public visibility, origin URL, and local
   worktree were verified after the documentation push.
+
+## 2026-08-14 — Copy-ready community submission artifact (complete)
+
+- Added `docs/community-submission-copy-ready.md`, containing only the GitHub
+  Discussion title/body Markdown with public repository and LICENSE links.
+- Retained only concise, editable maintainer, contact, and copyright-confirmation
+  placeholders; excluded draft checklist and posting instructions.
+- Updated the README to link the copy-ready artifact and to state that source is
+  public while package-registry publication has not occurred.
+- Static documentation validation confirmed required links/placeholders and the
+  absence of draft-only text; `git diff --check` passed.

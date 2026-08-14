@@ -15,7 +15,10 @@ Conversation Content Archive search and cited todo drafts.
 | Maintenance status | MVP foundation; pre-publication. No primary maintainer has been confirmed yet. |
 | Primary maintainer | `PRIMARY_MAINTAINER_NAME_TO_BE_CONFIRMED` |
 
-The ready-to-post Discussion text is in [the community submission draft](docs/community-submission-draft.md). Replace every remaining all-caps maintainer/contact placeholder before posting it.
+The clean, paste-ready Discussion text is in
+[the copy-ready community submission](docs/community-submission-copy-ready.md).
+The [submission draft](docs/community-submission-draft.md) retains its internal
+posting checklist.
 
 ## Scope
 
@@ -41,8 +44,8 @@ and [deployment](docs/deployment.md) before deploying.
 
 ## Installation and usage
 
-This repository is not yet published. Until a package or repository URL is
-confirmed, install it from a source checkout in the customer-controlled
+The source repository is public, but the plugin is not yet published to a
+package registry. Install it from a source checkout in the customer-controlled
 deployment environment. It requires Node 22.19+, Corepack/pnpm, PostgreSQL,
 and a customer-local WeCom SDK sidecar.
 
@@ -58,7 +61,7 @@ pnpm --filter @omdsh/wecom-archive-service start
 ```
 
 Never put real secrets in `.env.example`, Docker Compose, committed config, or
-issues. The intended publication target is `omdsh-dev/dsh-wecom-plugin`.
+issues.
 
 ## Cordis wiring
 
