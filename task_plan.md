@@ -117,6 +117,16 @@ Status: complete
 3. [x] Validate documentation references and the completed local build, then commit
    documentation only.
 
+### Phase 8 — Authorized personal-repository publication
+Status: in progress
+
+1. [x] Create the public `kenny245/dsh-wecom-plugin` repository and add it as
+   the local `origin`.
+2. [x] Push `codex/dsh-wecom-plugin-mvp` and make it the repository default
+   branch; no initial PR is created.
+3. [ ] Replace the community-draft repository URL placeholder, commit/push it,
+   and verify remote visibility, branch head, and clean worktree.
+
 ## Verification matrix
 
 | Area | Required evidence |

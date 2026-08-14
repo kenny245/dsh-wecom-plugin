@@ -62,3 +62,7 @@
   maintenance, risk, and compatibility sections.
 - Re-ran `pnpm run check` (typecheck plus 20 tests) and `pnpm run build`; both
   passed.
+- Created and published the public personal repository
+  `kenny245/dsh-wecom-plugin`; `codex/dsh-wecom-plugin-mvp` is the default
+  branch. The repository URL placeholder will be replaced in the community
+  submission draft before the final documentation-only push.

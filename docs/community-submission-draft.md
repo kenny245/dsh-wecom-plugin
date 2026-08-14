@@ -1,11 +1,11 @@
 # [Plugin] DSH WeCom Archive Search
 
-> Before posting this GitHub Discussion, replace every all-caps placeholder. Do not post this draft until the repository URL and primary maintainer have been confirmed.
+> Before posting this GitHub Discussion, replace every remaining all-caps maintainer/contact placeholder. Do not post this draft until the primary maintainer has been confirmed.
 
 ## Plugin name and repository
 
 - **Plugin name:** `dsh-wecom-archive`
-- **Repository:** `REPOSITORY_URL_TO_BE_REPLACED_BEFORE_POSTING`
+- **Repository:** [github.com/kenny245/dsh-wecom-plugin](https://github.com/kenny245/dsh-wecom-plugin)
 
 ## What it is and its relationship to DeepSeek
 
@@ -61,7 +61,7 @@ The project is released under the [MIT License](../LICENSE). The current LICENSE
 
 ## Posting checklist
 
-- [ ] Replace `REPOSITORY_URL_TO_BE_REPLACED_BEFORE_POSTING` with the real public repository URL.
+- [x] Repository URL set to [github.com/kenny245/dsh-wecom-plugin](https://github.com/kenny245/dsh-wecom-plugin).
 - [ ] Replace the maintainer name and contact placeholders.
 - [ ] Confirm the copyright holder named in `LICENSE`.
 - [ ] Re-run `pnpm run check` and `pnpm run build` from the release commit.

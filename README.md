@@ -8,14 +8,14 @@ Conversation Content Archive search and cited todo drafts.
 | Field | Current value |
 | --- | --- |
 | Plugin name | `dsh-wecom-archive` |
-| Repository URL | `REPOSITORY_URL_TO_BE_REPLACED_BEFORE_POSTING` |
+| Repository URL | [github.com/kenny245/dsh-wecom-plugin](https://github.com/kenny245/dsh-wecom-plugin) |
 | Relationship to DeepSeek | A native Cordis plugin for DeepSeek Harness. This is an integration project; do not present it as an official DeepSeek AI product without explicit approval. |
 | Open-source license | [MIT](LICENSE) |
 | Copyright ownership | The current LICENSE names `omdsh-dev`; confirm the legal copyright holder before public release. |
 | Maintenance status | MVP foundation; pre-publication. No primary maintainer has been confirmed yet. |
 | Primary maintainer | `PRIMARY_MAINTAINER_NAME_TO_BE_CONFIRMED` |
 
-The ready-to-post Discussion text is in [the community submission draft](docs/community-submission-draft.md). Replace every all-caps placeholder before posting it.
+The ready-to-post Discussion text is in [the community submission draft](docs/community-submission-draft.md). Replace every remaining all-caps maintainer/contact placeholder before posting it.
 
 ## Scope
 
