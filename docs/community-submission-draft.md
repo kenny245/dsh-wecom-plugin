@@ -44,7 +44,7 @@ The plugin calls the customer-deployed archive service. It searches only convers
 
 ## License and copyright ownership
 
-The project is released under the [MIT License](../LICENSE). The current LICENSE names `omdsh-dev`; confirm the legal copyright holder before publication.
+The project is released under the [MIT License](https://github.com/kenny245/dsh-wecom-plugin/blob/codex/dsh-wecom-plugin-mvp/LICENSE). The current LICENSE names `omdsh-dev`; confirm the legal copyright holder before publication.
 
 ## Maintenance status and maintainers
 
